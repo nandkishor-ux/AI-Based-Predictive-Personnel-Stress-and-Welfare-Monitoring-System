@@ -69,6 +69,14 @@ Python · Pandas · scikit-learn · XGBoost · Flask · Streamlit · joblib
 
 Originally targeted for Hugging Face Spaces, but Hugging Face changed its free-tier policy mid-project (Docker/Gradio Spaces now require a paid plan; the Streamlit SDK option was also deprecated from the Space-creation flow). The app is instead deployed on **Streamlit Community Cloud**, which is purpose-built for Streamlit apps and remains free.
 
+## Responsible-use boundaries
+
+This is a research prototype, not a validated personnel-screening, diagnostic, or command decision system. Its proxy dataset represents general tech workers and does not establish validity for military, police, or other uniformed personnel. Do not use its scores to make hiring, promotion, disciplinary, fitness-for-duty, deployment, or other consequential decisions about an individual.
+
+Any future real-world study would require appropriate legal and institutional approval, informed participation where applicable, data minimization, access controls, security review, bias assessment across relevant groups, and independent validation with representative data. A predicted score must never be treated as a clinical diagnosis or as a substitute for confidential human support.
+
+See [docs/responsible-use.md](docs/responsible-use.md) for the detailed boundaries and pre-deployment checklist.
+
 ## Limitations & next steps
 
 - **Proxy data.** This model is trained on a general tech-workforce dataset, not military/police personnel. Coefficients and predictions should be read as a working prototype, not a validated tool for uniformed-forces deployment.
