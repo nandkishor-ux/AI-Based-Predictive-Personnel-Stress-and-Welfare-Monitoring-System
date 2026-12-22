@@ -78,4 +78,4 @@ Originally targeted for Hugging Face Spaces, but Hugging Face changed its free-t
 ## Author
 
 Nand Kishor Kumar — B.Tech CSE (AI/ML), IILM University
-[GitHub](https://github.com/nandkishor-ux) · [LinkedIn](https://linkedin.com/in/nandkishor)
+[GitHub](https://github.com/nandkishor-ux) · [LinkedIn](https://www.linkedin.com/in/nandkishorkr/)
